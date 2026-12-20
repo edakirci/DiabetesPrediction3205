@@ -1,0 +1,14 @@
+# Build output
+diabetes_server
+*.o
+*.out
+a.out
+
+# Generated at runtime
+diabetes_normalized.csv
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
